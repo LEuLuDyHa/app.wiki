@@ -5,6 +5,9 @@ My first implementation of the WebAPI we're using didn't separate the `model` fr
 
 Because of that, I underestimated the time it would take me a bit but it was still reasonable. I'm still working on this improvement and I won't finish before the next sprint.
 
+## Luis
+I was only able to implement one of two tasks I had for this sprint. I was able to implement the first task I had chosen and get it working on the emulator within roughly the time I fixed for myself for the whole task. Sadly, tests turned out to be way more challenging than I anticipated and I got completely stuck on them. Because of this, I ended up only with minor advances after implementing the task, and without even starting the second one I had. I should have planned more carefully my tasks and chosen more carefully where to spend my time, instead of wasting it on dead-ends.
+
 ## Overall team
 We created too much tasks and couldn't exactly finish all of them before the sprint. However for a first sprint it was honestly ok.
 
