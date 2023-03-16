@@ -1,0 +1,11 @@
+# Summary for sprint 1
+
+## Dylan (Scrum Master)
+My first implementation of the WebAPI we're using didn't separate the `model` from the `data` cleanly enough, exposing some implementation details at the `model` level even though it shouldn't. 
+
+Because of that, I underestimated the time it would take me a bit but it was still reasonable. I'm still working on this improvement and I won't finish before the next sprint.
+
+## Overall team
+We created too much tasks and couldn't exactly finish all of them before the sprint. However for a first sprint it was honestly ok.
+
+We could have communicated a little bit better to coordinate our work and make sure we all go to the same direction. For example it was not clear to everyone how to use the WebAPI, so a meeting to clarify this could have been useful.
