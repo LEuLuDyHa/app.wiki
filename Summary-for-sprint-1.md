@@ -15,6 +15,6 @@ on my task, I should have worked on it on times I wasn't tired because I figured
 I didn't have time to finish my second task due to some unexpected behaviors I had to learn about. I should have thought that for the start of the project, a lot of the tasks' estimations would need to take into account a lot of learning. I will make sure to consider this in the future.
 
 ## Overall team
-We created too much tasks and couldn't exactly finish all of them before the sprint. However for a first sprint it was honestly ok.
+We created too much tasks and couldn't exactly finish all of them before the sprint. However for a first sprint it was honestly ok. As it was the first sprint, we especially underestimated the "learning phase" coming with each task.
 
 We could have communicated a little bit better to coordinate our work and make sure we all go to the same direction. For example it was not clear to everyone how to use the WebAPI, so a meeting to clarify this could have been useful.
