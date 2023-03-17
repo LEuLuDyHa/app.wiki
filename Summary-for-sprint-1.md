@@ -22,6 +22,7 @@ I also started working on a User Profile Activity but a bit late in the sprint s
 I managed my time very badly this sprint and haven't advanced much.
 
 ## Eugène
+I spent a lot of time trying to debug the google authenticationm but the proble; was only due to the HitlViewModel injection. 
 
 ## Overall team
 We created too much tasks and couldn't exactly finish all of them before the sprint. However for a first sprint it was honestly ok. As it was the first sprint, we especially underestimated the "learning phase" coming with each task.
