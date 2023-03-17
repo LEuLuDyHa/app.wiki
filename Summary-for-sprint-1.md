@@ -16,6 +16,10 @@ I didn't have time to finish my second task due to some unexpected behaviors I h
 
 ## Hana
 
+I wasted too much time this sprint on watching tutorials and trying to catch up on how to properly use Jetpack Compose and all the other frameworks/libraries we're using. My plan was to use Figma to work on the User Interface however I underestimated the task and using Figma was just too new and complex for me, so I just drew basic sketches of what the application should look like. 
+I also started working on a User Profile Activity but a bit late in the sprint so I didn't have enough material for a pull request.
+I managed my time very badly this sprint and haven't advanced much.
+
 ## Eugène
 
 ## Overall team
