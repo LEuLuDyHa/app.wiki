@@ -11,6 +11,8 @@ Once again, I wasn't able to complete all tasks I fixed for myself this sprint. 
 
 This sprint I also struggled greatly to write a few UI tests that I wanted to be as self contained as possible (and following assistants' recommendations). Fortunately I have been able to get a somewhat better coverage on a few classes at least, despite spending lots of time trying to get my first few UI tests working because of hilt and problems with Cirrus. Hopefully subsequent tests will be easier for me to write.
 
+One last problem I encountered is that I didn't coordinate enough with another teammate, and we somewhat stepped on each other with our pull requests.
+
 ## Léo
 
 
