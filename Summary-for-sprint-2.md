@@ -15,6 +15,9 @@ One last problem I encountered is that I didn't coordinate enough with other tea
 
 ## Léo
 
+I had not many problems with development. However, I made wrong estimates on my tasks because I forgot to account for the time taken on testing and merging. In the future, I will take this into account for next sprint and my estimates should be more accurate. 
+
+The merge with everyone's work wasn't so pleasant as a lot of us worked on the same files for this sprint but that should no longer be the case as we now have a bigger code base and should be able to prevent that.
 
 ## Hana
 
