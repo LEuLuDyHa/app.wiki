@@ -22,6 +22,8 @@ The merge with everyone's work wasn't so pleasant as a lot of us worked on the s
 
 ## Hana
 
+During this sprint, I did not manage to finish all my tasks but I added a User Profile and started to write functions to get User information from the Firebase realtime database.
+I also once again spent a lot of time reading about firebase and figuring out its potential uses instead of actually implementing something. 
 
 ## Overall team
 
