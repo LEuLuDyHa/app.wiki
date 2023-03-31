@@ -5,7 +5,7 @@
 I once again had some issues with the emulator which do not seem to occur for others. Among other things, any modifications done on the device are not persisted after a restart. Since my google authentication task requires the device to have a google account signed in (in the system settings), this was being removed every time (initially without me noticing). I also underestimated the time required to complete my tasks once again but was happy to reach something functional and integrated into the rest app. 
 
 ## Dylan
-
+I estimated to work more than 13 hours (18 hours) and I indeed did. However my estimate was approximately correct and I'm happy that I could finish these backend tasks on which the whole project depends on. One big issue is that I couldn't merge anything functional before I implemented the whole system, which results in a huge pull request that was awful to review. I definitely need to make sure to split my work in multiple subtasks that I can merge.
 
 ## Luis
 Once again, I wasn't able to complete all tasks I fixed for myself this sprint. I underestimated the time I would need to fix problems when recovering a branch from the bootcamp that was lots of commits behind main, together with a few problems from google API's key. I also greatly underestimated the time I would have to spend to properly understand everything written by other teammates in order to be able to "link" my work to theirs. Thankfully I could properly communicate with them when in need so that they could help me out.
