@@ -2,6 +2,7 @@
 
 ## Eugène (Scrum Master)
 
+I once again had some issues with the emulator which do not seem to occur for others. Among other things, any modifications done on the device are not persisted after a restart. Since my google authentication task requires the device to have a google account signed in (in the system settings), this was being removed every time (initially without me noticing). I also underestimated the time required to complete my tasks once again but was happy to reach something functional and integrated into the rest app. 
 
 ## Dylan
 
@@ -23,3 +24,5 @@ The merge with everyone's work wasn't so pleasant as a lot of us worked on the s
 
 
 ## Overall team
+
+We had some branches which modified a lot of files (some of which in common) and diverged quite a bit. It hence took some time and effort to merge them together. For future sprints, we should try to make smaller tasks, so that we are able to merge them into the main branch sooner. Syncing our work throughout the sprint would also be a good opportunity for us to understand other member's work, in further detail than mentioned during our standup meetings. Nevertheless, we are overall seing some progress compared to the first sprint, both on the implementation and process sides.
