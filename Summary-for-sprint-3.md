@@ -4,7 +4,7 @@
 Some of my tasks were poorly specified. At the beginning of the sprint, we knew what we wanted to do but we had no idea how to do it so the specification (and time estimation) of the task was really off. Once I had a very clear idea how to implement what we wanted, I changed the task description and time estimation to match the reality. Overall, my total time estimation was quite good, slightly underestimated.
 
 ## Luis
-
+Unfortunately, my tasks were not perfectly planned and not thought about enough. I had to lose time properly setting them up. Sprint organization was lacking on my end. Unfortunately, I spent a good amount of time dealing with our project architecture and hilt injection, which are things that I thought I had (more or less) understood. Ignoring these two issues, I was able to properly advance in the tasks.
 
 
 ## Léo
