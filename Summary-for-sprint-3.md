@@ -1,7 +1,7 @@
 # Summary for sprint 3
 
 ## Dylan
-
+Some of my tasks were poorly specified. At the beginning of the sprint, we knew what we wanted to do but we had no idea how to do it so the specification (and time estimation) of the task was really off. Once I had a very clear idea how to implement what we wanted, I changed the task description and time estimation to match the reality. Overall, my total time estimation was quite good, slightly underestimated.
 
 ## Luis
 
@@ -18,3 +18,4 @@ There is progress compared with the previous sprints: I had less issues with And
 
 
 ## Overall Team
+- Easy merges
