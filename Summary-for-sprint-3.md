@@ -11,6 +11,7 @@ Some of my tasks were poorly specified. At the beginning of the sprint, we knew 
 No trouble for this sprint overall, I was on time on all my tasks and didn't have any major issue. I would also say that the merge went more smoothly this time so that's a good point.
 
 ## Hana (Scrum Master)
+I overestimated the time my tasks would take, I implemented functions to access data from the Firebase Realtime Database, however, I was working on an old branch from main and hence, when I merged my branch with main I realised that there were compatibility issues with new changes in the main branch so my functions need to be slightly modified to work during the next sprint. I also wasted a lot of time trying to sign in using the google authentication on the app but I had a lot of issues finding my SHA-1 key and did not manage to do so.
 
 
 ## Eugène
@@ -18,4 +19,4 @@ There is progress compared with the previous sprints: I had less issues with And
 
 
 ## Overall Team
-- Easy merges
+This sprint ran smoothly, we only managed to do one standup meeting with all of the team because of the week of holidays but we communicated well throughout the sprint. No one reported any issues and the merges with main are not as bad as during the other sprints, we managed to parallelise well our tasks.
