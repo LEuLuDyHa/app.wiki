@@ -1,5 +1,6 @@
 # Summary for sprint 4
 ## Dylan
+I had to replace one of my tasks to focus on reaching 70% coverage instead. Apart from that, it was a good amount of work and quite well estimated.
 
 ## Luis (Scrum Master)
 
