@@ -3,7 +3,7 @@
 I had to replace one of my tasks to focus on reaching 70% coverage instead. Apart from that, it was a good amount of work and quite well estimated.
 
 ## Luis (Scrum Master)
-I struggled greatly trying to solve bugs that were not accounted for in the sprint planning. I could not avoid them since they made it impossible for me to keep advancing properly. Trying to solve them incurred problems with other team members. Because of this, I couldn't finish my task this sprint.
+I struggled greatly trying to solve bugs that were not accounted for in the sprint planning. I could not avoid them since they made it impossible for me to keep advancing properly. Trying to solve them incurred problems with other team members. Because of this, I couldn't finish all my tasks this sprint.
 
 ## Léo 
 I got way behind on my tasks this week because of a personal matter and all the work it had me do to overcome the fact that I couldn't work for half a week because of it. I also got stuck with a nasty bug which I still have to resolve. I may need to work more on next sprint to compensate for this one.
