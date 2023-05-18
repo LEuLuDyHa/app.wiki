@@ -8,7 +8,7 @@ Whenever you hear about a new book that sounds cool, search for it and add it to
 
 # Sprint 3
 
-Are you an avid reader and feel like you lose sometimes lose track of all the books you’d like to read ? Well worry no more, we are introducing IBDB.
+Are you an avid reader and feel like you sometimes lose track of all the books you’d like to read ? Well worry no more, we are introducing IBDB.
 
 This app will not only allow you to keep track your readings list, 
 But also rate the books if you have finished in order to 
