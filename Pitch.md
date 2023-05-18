@@ -11,8 +11,8 @@ Whenever you hear about a new book that sounds cool, search for it and add it to
 Are you an avid reader and feel like you sometimes lose track of all the books you’d like to read ? Well worry no more, we are introducing IBDB.
 
 This app will not only allow you to keep track your readings list, 
-But also rate the books if you have finished in order to 
-share your opinion with your friends 
-and get some better recommendations for some new books you might have never heard of otherwise.
+But also rate the books you have finished in order to 
+share your opinion with your friends.
+You will also get some better recommendations for some new books you might have never heard of otherwise.
 
-In addition to that, IBDB will also connect you with other users close to you with whom who you are able to exchange some of your books.
+In addition to that, IBDB will also connect you with other users close to you with whom you will be able to exchange some the books you love !
