@@ -1,6 +1,7 @@
 # Summary for sprint 5
 
 ## Dylan
+I'm happy that I could reach 80%, unfortunately (and it was expected) it went back down to 75% after merging the bluetooth. I didn't encounter any blockers or issues.
 
 ## Luis 
 
